@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.h1 {
+  font-size: 24px;
+}
+
+.h2 {
+  font-size: 24px;
+}
+
+.wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  gap: 30px;
+  padding: 30px 0;
+}
+
+.header__info {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+
+.header__contacts {
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.about {
+  margin-top: 20px;
+}
+
+.table {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.table__hobbies {
+  border: 1px solid #008000;
+  border-radius: 10px 0 0 10px;
+}
+
+.table__hobbies-title,
+.table__social-title {
+  border-bottom: 1px solid green;
+  text-align: center;
+  color: green;
+  padding: 5px 0;
+  font-weight: bold;
+}
+
+.table__social {
+  border: 1px solid #008000;
+  border-radius: 0 10px 10px 0;
+
+}
+
+.table__list {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.table__content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.table__list-item:hover {
+  cursor: pointer;
+  color: green;
+}
+
+.table__list-item>a {
+  text-decoration: none;
+  color: black;
+}
+
+.title {
+  background: green;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  padding: 5px 0;
+  margin-top: 60px;
+}
+
+.technologies {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.technologies__item {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  align-items: center;
+  padding-top: 30px;
+  padding-bottom: 60px;
+  width: 100px;
+  border-radius: 10px;
+  height: 70px;
+  transition: all 0.5s ease-in-out;
+}
+
+.technologies__item>img {
+  border-radius: 50%;
+}
+
+.technologies__item:hover {
+  cursor: pointer;
+  background: #ffffff;
+  border-radius: 5px;
+  width: 129px;
+  height: 70px;
+  box-shadow: 0px 4px 20px 0px rgba(90, 150, 69, 1);
+}
+.table__center{
+  padding-top: 13px;
+  padding-bottom: 20px;
+}
+
+.text-field__input {
+  width: 365px;
+  height: 25px;
+  padding: 0.375rem 0.75rem;
+  line-height: 1.5;
+  color: #212529;
+  border: 1px solid #bdbdbd;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+.text-field__input::placeholder {
+  color: #212529;
+  opacity: 0.4;
+}
+
+.text-field__input:focus {
+  color: #212529;
+  background-color: #fff;
+  border-color: #bdbdbd;
+  outline: 0;
+}
+.footer__input{
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+.questions{
+  width: 775px;
+  height: 90px;
+  padding: 0.375rem 0.75rem;
+  line-height: 1.5;
+  color: #212529;
+  border: 1px solid #bdbdbd;
+  border-radius: 5px;
+  margin-top: 15px;
+  resize: none;
+  font-size: 14px;
+  font-family: inter;
+}
+.questions:focus {
+  color: #212529;
+  background-color: #fff;
+  border-color: #bdbdbd;
+  outline: 0;
+}
+.questions::placeholder{
+  color: #212529;
+  opacity: 0.4;
+}
+.button__footer{
+  display: block;
+  text-align: center;
+  margin: auto;
+  width: 125px;
+  height: 33px;
+  margin-top: 14px;
+  background: green;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  border: none;
+
+}
+.button__footer:hover{
+  cursor: pointer;
+  
+}
